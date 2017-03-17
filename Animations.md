@@ -1,1 +1,1 @@
-# [Animations](http://jsbin.com/poqeqejado/6/edit?html,css)
+# [Animations](http://output.jsbin.com/poqeqejado/6)
